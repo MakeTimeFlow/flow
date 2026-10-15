@@ -110,7 +110,7 @@ done
 #    The server-side half is skipped when the server repo isn't on this machine.
 TOOLS="get_temporal_context list_tasks assess_capacity check_fit create_task update_task
        time_spent_summary stalled_tasks complete_task cancel_task set_waiting_for add_followup
-       move_bucket start_timer get_foundations list_stories read_story create_story update_story
+       move_bucket start_timer get_foundations get_flourishing_map list_stories read_story create_story update_story
        update_story_stage update_story_dates update_values update_strengths update_relationships
        clear_values clear_strengths clear_relationships
        list_reflections create_reflection stop_timer list_active_timers

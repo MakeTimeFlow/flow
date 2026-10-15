@@ -10,6 +10,7 @@ The ledger lives **in MakeTimeFlow**, read and written through the MCP:
 
 - **Stories**: `list_stories` (no args) returns the current stack — per horizon, the active story or an in-window draft written ahead. `read_story` for full content + the watcher's evaluation feedback. `update_story` writes (whole body). Past stories are kept by the server automatically — **there is no archiving step**; history is the record.
 - **Foundations**: `get_foundations` returns values (ordered), strengths, and relationships in one call, plus the canonical values catalog; `update_values` / `update_strengths` / `update_relationships` write them.
+- **Flourishing**: `get_flourishing_map` returns the six life domains — each one's self-rating, what they're aiming at, and their reflections in full, each dated. Read-only. How recent a reflection is decides whether it's theirs to hear back or an invitation to revisit.
 - **Reflections**: `list_reflections` returns what the user wrote at their rituals and in their journal — the only record of what happened *outside* tasks and timers. `create_reflection` records something back into the journal stream.
 
 Trust the tool descriptions for parameters and semantics — this skill carries the workflow, not the schema.

@@ -24,7 +24,7 @@ Join the week's intention to today's reality, then propose a realistic, aligned 
 
 ## What arrives on its own
 
-Before proposing anything, `read_repeating_tasks`. Its `assignment` says whether today's repeating lines arrive automatically each morning (`automatic`) and whether the week's time blocks are already placed ahead (`assign_ahead` beyond `on_the_day`). If they are, they are already in the list and on the calendar: plan *around* them, and never draft a task that duplicates a line in `todays_lines`. If assignment is manual, the lines wait for the user to press Assign in BeginWell — say so rather than assuming they exist.
+Before proposing anything, `read_repeating_tasks`. Its `assignment` says whether today's repeating lines arrive automatically each morning (`repeating_tasks_auto_assign_enabled`) and whether the week's time blocks are already placed ahead (`repeating_tasks_assign_ahead` beyond `on_the_day`). If they are, they are already in the list and on the calendar: plan *around* them, and never draft a task that duplicates a line in `todays_lines`. If assignment is manual, the lines wait for the user to press Assign in BeginWell — say so rather than assuming they exist.
 
 ## The depleted day — when none of it appeals
 
