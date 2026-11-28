@@ -64,7 +64,7 @@ The app takes it from there: the timer is running, and the ritual opens. This is
 
 | Tool | Use in flow |
 |------|-------------|
-| `get_ritual` | One ritual as it stands: the steps that apply today (key, label, done), the writing saved so far, Begin Well's focus, started/complete. Read before guiding a ritual; it never creates one. |
+| `get_ritual` | One ritual as it stands: the steps that apply today (key, label, done; built-in steps also carry line, kind and voice, plus panel when one shows beside the step), the writing saved so far, Begin Well's focus, started/complete. Ask each step in its `line`, the screen's own words. A `workspace` step is done by hand on screen, unless `voice` is true, when you do it together by talking. Read before guiding a ritual; it never creates one. |
 | `complete_ritual_step` | Tick one step by its key from `get_ritual`, as it finishes. Never changes completion. |
 | `complete_ritual` | Finish the ritual: closes its calendar block and counts it as done for reminders. Idempotent. |
 | `set_focus` | Today's focus (Begin Well's "decide on your focus"), optionally morning energy low/okay/high. Not a task highlight. |
