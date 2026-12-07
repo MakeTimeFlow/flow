@@ -29,7 +29,8 @@ done
 for f in SKILL.md README.md .lint.sh \
   references/aligned-action.md references/mcp-tools.md references/success-story-coaching.md \
   references/plan-my-day.md references/weekly-wrap.md references/triage.md \
-  references/intentional-timer.md references/loop-check.md references/shutdown.md \
+  references/intentional-timer.md references/loop-check.md references/shutdown.md references/chief-of-staff.md \
+  assets/chief-of-staff/settings.md assets/chief-of-staff/morning.md assets/chief-of-staff/midday.md assets/chief-of-staff/shutdown.md \
   assets/templates/README.md \
   assets/templates/horizons/long-term.md assets/templates/horizons/medium-term.md assets/templates/horizons/short-term.md \
   assets/templates/foundations/values.md assets/templates/foundations/strengths.md assets/templates/foundations/relationships.md; do
@@ -84,7 +85,7 @@ fi
 # 4. Frontmatter on every skill
 grep -q '^name: flow$' "$S/SKILL.md" || { echo "SKILL.md: bad name"; fail=1; }
 grep -q '^description: ' "$S/SKILL.md" || { echo "SKILL.md: no description"; fail=1; }
-for door in setup triage plan-my-day focus wrap loop-check shutdown; do
+for door in setup triage plan-my-day focus wrap loop-check shutdown chief-of-staff; do
   d="skills/$door/SKILL.md"
   test -f "$d" || { echo "MISSING $d"; fail=1; continue; }
   grep -q "^name: $door$" "$d" || { echo "$d: bad name"; fail=1; }
@@ -94,7 +95,7 @@ for door in setup triage plan-my-day focus wrap loop-check shutdown; do
 done
 
 # 5. Every references/*.md named in SKILL.md or a door resolves
-for src in "$S/SKILL.md" skills/setup/SKILL.md skills/triage/SKILL.md skills/plan-my-day/SKILL.md skills/focus/SKILL.md skills/wrap/SKILL.md skills/loop-check/SKILL.md skills/shutdown/SKILL.md; do
+for src in "$S/SKILL.md" skills/setup/SKILL.md skills/triage/SKILL.md skills/plan-my-day/SKILL.md skills/focus/SKILL.md skills/wrap/SKILL.md skills/loop-check/SKILL.md skills/shutdown/SKILL.md skills/chief-of-staff/SKILL.md; do
   test -f "$src" || continue
   for ref in $(grep -oE 'references/[a-z-]+\.md' "$src" | sort -u); do
     test -f "$S/$ref" || { echo "$src links missing $ref"; fail=1; }
@@ -105,6 +106,8 @@ done
 for f in horizons/long-term horizons/medium-term horizons/short-term foundations/values foundations/strengths foundations/relationships; do
   head -1 "$S/assets/templates/$f.md" | grep -q '^<!-- flow:template -->$' || { echo "no sentinel: $f"; fail=1; }
 done
+
+head -1 "$S/assets/chief-of-staff/settings.md" | grep -q '^<!-- flow:template -->$' || { echo "no sentinel: chief-of-staff/settings"; fail=1; }
 
 # 7. Every MCP tool the skill names is documented, and still exists server-side.
 #    The server-side half is skipped when the server repo isn't on this machine.

@@ -1,6 +1,6 @@
 # flow skill — internals
 
-The umbrella skill: the Aligned Action daily loop, read and written in MakeTimeFlow over the MCP. Claude invokes this one automatically when the user says "plan my day", "I'm drowning", "weekly review", "write my success story", and similar. The typed doors in `skills/setup`, `skills/triage`, `skills/plan-my-day`, `skills/focus`, `skills/shutdown`, `skills/wrap`, and `skills/loop-check` are thin routers into the same playbooks.
+The umbrella skill: the Aligned Action daily loop, read and written in MakeTimeFlow over the MCP. Claude invokes this one automatically when the user says "plan my day", "I'm drowning", "weekly review", "write my success story", and similar. The typed doors in `skills/setup`, `skills/triage`, `skills/plan-my-day`, `skills/focus`, `skills/shutdown`, `skills/wrap`, `skills/loop-check`, and `skills/chief-of-staff` are thin routers into the same playbooks.
 
 Installation and user-facing docs live in the [repo README](../../README.md).
 
@@ -15,6 +15,8 @@ Installation and user-facing docs live in the [repo README](../../README.md).
 | `references/shutdown.md` | Closing the day — stop the clock, carry honestly, capture the reflection |
 | `references/weekly-wrap.md` | The weekly WRAP playbook, step by step |
 | `references/loop-check.md` | Done ≠ delivered — completed work whose outcome never landed |
+| `references/chief-of-staff.md` | Three scheduled, read-only weekday briefings (morning, midday, shutdown): the settings interview, install and retune |
+| `assets/chief-of-staff/` | The briefing prompt templates plus `settings.md`, the one place a person's details live |
 | `references/success-story-coaching.md` | Outcome-shaped story drafting across the three horizons |
 | `references/aligned-action.md` | The framework, how each foundation is load-bearing, unfilled **and stale** horizon detection, the mirror-and-correct cold start, legacy-workspace migration |
 | `references/mcp-tools.md` | Which tool to reach for, and the gotchas that bite |

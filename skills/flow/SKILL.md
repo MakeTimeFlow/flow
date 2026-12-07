@@ -40,6 +40,7 @@ Reads are free. **Never create or modify anything silently — draft it, get a y
 | "shutdown" / "done for the day" / "close out" | `references/shutdown.md` | `/flow:shutdown` |
 | "weekly review" / "wrap" | `references/weekly-wrap.md` | `/flow:wrap` |
 | "have I dropped something?" / "did that ever get finished" | `references/loop-check.md` | `/flow:loop-check` |
+| "set up my chief of staff" / "scheduled briefings" / "retune my briefings" | `references/chief-of-staff.md` | `/flow:chief-of-staff` |
 | "write/update my success story" / "set my goals" | `references/success-story-coaching.md` | — |
 | first run / stories are empty or template | `references/aligned-action.md` (framework · unfilled detection · staleness · mirror-and-correct cold start · legacy-workspace migration) | `/flow:setup` |
 | "which MCP tool / how" | `references/mcp-tools.md` | — |

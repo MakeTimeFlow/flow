@@ -40,6 +40,7 @@ Finally, check everything is wired up:
 | `/flow:plan-my-day` | Reads this week's success story, grounds your real capacity, proposes a realistic aligned day |
 | `/flow:focus` | Sets up a focus block properly — what done looks like, why it matters now, what you'll do when you get pulled off — then runs the timer |
 | `/flow:shutdown` | Closes the day — stops the clock, names what you actually finished, sets tomorrow's first block, captures the reflection |
+| `/flow:chief-of-staff` | Sets up three scheduled weekday briefings (morning triage, midday catch-up, shutdown) from your tasks, mail, calendar and people. They read and propose, and never send or change anything |
 | `/flow:wrap` | Accounts for what you actually delivered, names the gap honestly, gives everything still open a home, writes next week |
 | `/flow:loop-check` | Finds work marked done whose outcome never landed — the reply that never came, the handoff nobody picked up |
 
